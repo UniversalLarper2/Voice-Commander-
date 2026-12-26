@@ -22,7 +22,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <MauiIcon Include="appicon" ForegroundFile="InShot_20261226_141715515.svg" Color="#1E1E1E" />
+    <MauiIcon Include="InShot_20261226_141715515.svg" Color="#1E1E1E" />
   </ItemGroup>
 
 </Project>
