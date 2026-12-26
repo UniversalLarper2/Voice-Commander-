@@ -21,8 +21,4 @@
     <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.0" />
   </ItemGroup>
 
-  <ItemGroup>
-    <MauiIcon Include="InShot_20261226_141715515.svg" Color="#1E1E1E" />
-  </ItemGroup>
-
 </Project>
